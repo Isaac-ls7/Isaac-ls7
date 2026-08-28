@@ -1,16 +1,14 @@
-## Hi there 👋
+### Olá, mundo! 👋 Eu sou o Isaac Lima
 
-<!--
-**Isaac-ls7/Isaac-ls7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas (TADS) no IFPI e entusiasta de tecnologia, focado em entender desde a lógica de software até a infraestrutura por trás dos sistemas.
 
-Here are some ideas to get you started:
+- 💻 **Desenvolvimento:** Praticando lógica de programação e POO com Java, além de estruturar páginas web.
+- 🛠️ **Infraestrutura & Hardware:** Curioso por manutenção de eletrônicos, montagem de computadores e redes de computadores.
+- ⚽ **No tempo livre:** Acompanhando futebol e explorando novas formas de resolver problemas técnicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📊 Tecnologias e Interesses
+* **Linguagens & Web:** Java, HTML, CSS, JavaScript
+* **Ferramentas:** NetBeans, Git, GitHub
+* **Áreas de Estudo:** Algoritmos, Estrutura de Dados e Redes de Computadores
